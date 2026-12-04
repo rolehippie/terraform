@@ -50,7 +50,7 @@ Architecture for terraform repo
 #### Default value
 
 ```YAML
-terraform_arch: "{{ 'arm64' if ansible_facts['architecture'] in ['aarch64', 'arm64'] else 'amd64' }}"
+terraform_arch: "{{ {'x86_64': 'amd64', 'i386': 'i386', 'i686': 'i386', 'aarch64': 'arm64', 'arm64': 'arm64', 'armv5tel': 'arm', 'armv6l': 'arm', 'armv7l': 'armhf', 'ppc64le': 'ppc64el', 's390x': 's390x'}.get(ansible_facts['architecture'], 'amd64') }}"
 ```
 
 ### terraform_checkov_enabled
@@ -100,7 +100,7 @@ Architecture for tflint
 #### Default value
 
 ```YAML
-terraform_tflint_arch: "{{ 'arm64' if ansible_facts['architecture'] in ['aarch64', 'arm64'] else 'amd64' }}"
+terraform_tflint_arch: "{{ {'x86_64': 'amd64', 'i386': '386', 'i686': '386', 'aarch64': 'arm64', 'arm64': 'arm64', 'armv5tel': 'arm', 'armv6l': 'arm', 'armv7l': 'arm'}.get(ansible_facts['architecture'], 'amd64') }}"
 ```
 
 ### terraform_tflint_download
@@ -140,7 +140,7 @@ Architecture for tfsec
 #### Default value
 
 ```YAML
-terraform_tfsec_arch: "{{ 'arm64' if ansible_facts['architecture'] in ['aarch64', 'arm64'] else 'amd64' }}"
+terraform_tfsec_arch: "{{ {'x86_64': 'amd64', 'aarch64': 'arm64', 'arm64': 'arm64'}.get(ansible_facts['architecture'], 'amd64') }}"
 ```
 
 ### terraform_tfsec_download
