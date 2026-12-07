@@ -1,5 +1,26 @@
 # Changelog
 
+## [2.22.0](https://github.com/rolehippie/terraform/compare/v2.21.0...v2.22.0) (2026-12-07)
+
+* automated release update [skip ci] ([fa7f35d](https://github.com/rolehippie/terraform/commit/fa7f35d6de757c802d821cdef5b4962c107b2058))
+* automated release update [skip ci] ([2c9a208](https://github.com/rolehippie/terraform/commit/2c9a2085ed824a36c375f89a664d58f591af56af))
+
+### Features
+
+* extend arch detection list to all available values ([c204d61](https://github.com/rolehippie/terraform/commit/c204d615d0454edfd84793174f375e40b12a745c))
+
+### Dependencies
+
+* **mise:** update dependency pipx:ansible-core to v2.22.1 ([#130](https://github.com/rolehippie/terraform/issues/130)) ([7023a54](https://github.com/rolehippie/terraform/commit/7023a54ececce4ce89eb16dcf5e47c2e8a5a2b07))
+* **mise:** update dependency pipx:ansible-doctor to v8.4.5 ([#126](https://github.com/rolehippie/terraform/issues/126)) ([3801ed3](https://github.com/rolehippie/terraform/commit/3801ed3264430755bae66336b9eeb5c99e01aba4))
+* **mise:** update dependency pipx:ansible-lint to v26.11.1 ([#127](https://github.com/rolehippie/terraform/issues/127)) ([379f3bf](https://github.com/rolehippie/terraform/commit/379f3bf41548c48d12b18fc5ead3dc33142d78cb))
+* **mise:** update dependency pipx:molecule to v26.11.1 ([#128](https://github.com/rolehippie/terraform/issues/128)) ([eab0adc](https://github.com/rolehippie/terraform/commit/eab0adc620725c9572c98d76259c8f6618ec84c9))
+* **mise:** update dependency pipx:molecule to v26.12.0 ([#132](https://github.com/rolehippie/terraform/issues/132)) ([7e8e783](https://github.com/rolehippie/terraform/commit/7e8e783571792b7ee7ef13550d6e573e872e379a))
+* **mise:** update dependency prek to v0.5.11 ([#125](https://github.com/rolehippie/terraform/issues/125)) ([4bcce48](https://github.com/rolehippie/terraform/commit/4bcce48a7d2ba26d15b0c9b34fbd48b447be2588))
+* **mise:** update dependency prek to v0.5.12 ([#129](https://github.com/rolehippie/terraform/issues/129)) ([8ffcba4](https://github.com/rolehippie/terraform/commit/8ffcba46e9478f433ac56b210a5ee13dc83da16e))
+* **mise:** update dependency prek to v0.6.0 ([#131](https://github.com/rolehippie/terraform/issues/131)) ([03ec3d6](https://github.com/rolehippie/terraform/commit/03ec3d6d9b4b7b0c5bc8483707e90d08b4342a83))
+* **mise:** update dependency prek to v0.6.1 ([#133](https://github.com/rolehippie/terraform/issues/133)) ([849a57a](https://github.com/rolehippie/terraform/commit/849a57a899f1b0b9eb28755d52d37244b05fe8af))
+
 ## [2.21.0](https://github.com/rolehippie/terraform/compare/v2.20.0...v2.21.0) (2026-11-16)
 
 * automated readme update [skip ci] ([9c5dce3](https://github.com/rolehippie/terraform/commit/9c5dce30893da60333b205e3bd33e0745edc4302))
